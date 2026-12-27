@@ -1,4 +1,10 @@
-# 🏋️‍♂️ XPASS - Fitness Ecosystem (Vercel Ready)
+# XPASS — Fitness Ecosystem Prototype
+
+**English overview:** An AI-assisted fitness platform prototype with class reservations, credit balances, partner and admin dashboards, QR check-in and a Google Gemini-powered coach. The project uses React, TypeScript, Vite, Tailwind CSS, local persistence and Vercel serverless functions.
+
+[Demo](https://xpass-eta.vercel.app) · [Project portfolio](https://github.com/jonathanfferreira/jonathanfferreira/blob/main/PROJECTS.md)
+
+## Documentação em português
 
 Uma plataforma completa, futurista e de alta performance ("Future Prime" / tema Onyx & Neon Orange `#FF5200`) que conecta academias, estúdios e alunos por meio de créditos flexíveis, reservas inteligentes, command center para parceiros, painel administrativo e **AI Coach** integrado com o Google Gemini.
 
